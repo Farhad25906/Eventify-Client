@@ -4,8 +4,8 @@ A modern, comprehensive React application for managing events, tailored for User
 
 ## 🌐 Live URL
 
-- **Frontend:** [https://eventify-client.vercel.app](https://eventify-client.vercel.app) (Placeholder)
-- **Backend API:** [https://eventify-server-production.up.railway.app](https://eventify-server-production.up.railway.app)
+- **Frontend:** [https://eventify-bd.netlify.app/](https://eventify-bd.netlify.app/)
+- **Backend API:** [https://eventify-server-alpha.vercel.app](https://eventify-server-alpha.vercel.app)
 
 ---
 
@@ -179,7 +179,7 @@ VITE_FIREBASE_APP_ID=your_app_id
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/Eventify.git
+   git clone https://github.com/Farhad25906/Eventify-Client.git
    cd Eventify/Eventify-Client
    ```
 
@@ -222,11 +222,6 @@ For quick testing, you can use these demo credentials (if available) or create a
 
 ---
 
-## 📄 License
-
-This project is licensed under the ISC License.
-
----
 
 ## 📞 Support
 
